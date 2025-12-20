@@ -1,0 +1,16 @@
+@import url("../../style.css");
+
+#container-header {
+    padding: 0 50px;
+    display: flex;
+    background-color: var(--black);
+}
+
+#container-header > div {
+    flex: 1;
+    display: flex;
+}
+
+#container-header > div > a {
+    flex: 1;
+}
